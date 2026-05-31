@@ -10,3 +10,7 @@ This agent does NOT generate artificial volume because:
 ## On-chain Evidence
 - Registration TX: mwdeazdxW17JpwyacyCVQLsG3xnwHdiZu69EAXbHZkRnXe1VYXUWGuaxgGQZsgzxjYfRueqJJcbut9z3mA1bBta
 - AgentPda: CUMRudURg3fPw8F9fXL4SgrvbFpag82SdRyi9Ehrn3sh
+
+---
+
+*Preparado para Terminal 3 Hackathon (4-7 Junio 2026): El agente será mejorado con identidad verificable (DID/VC) y delegación de usuario, manteniendo la misma arquitectura autónoma y de pagos x402. Ver T3_INTEGRATION_PLAN.md.*

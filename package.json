@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "t3:integrate": "npm install --no-audit --no-fund @terminal3/bbs_vc @terminal3/sdk && node src/services/smoke-test.js"
   },
   "keywords": [],
   "author": "",
