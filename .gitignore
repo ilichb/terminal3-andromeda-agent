@@ -1,0 +1,5 @@
+node_modules/
+.env
+t3-onboarding-issues.md
+.DS_Store
+*.log
