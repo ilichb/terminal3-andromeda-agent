@@ -11,6 +11,10 @@ This agent does NOT generate artificial volume because:
 - Registration TX: mwdeazdxW17JpwyacyCVQLsG3xnwHdiZu69EAXbHZkRnXe1VYXUWGuaxgGQZsgzxjYfRueqJJcbut9z3mA1bBta
 - AgentPda: CUMRudURg3fPw8F9fXL4SgrvbFpag82SdRyi9Ehrn3sh
 
----
+## Terminal 3 Hackathon Preparation (June 4-7, 2026)
+This agent will be extended with Terminal 3's Agent Auth SDK to provide:
+- Verifiable identity (DID)
+- User-delegated authorization (scoped permissions)
+- TEE-secured execution (simulated or real)
 
-*Preparado para Terminal 3 Hackathon (4-7 Junio 2026): El agente será mejorado con identidad verificable (DID/VC) y delegación de usuario, manteniendo la misma arquitectura autónoma y de pagos x402. Ver T3_INTEGRATION_PLAN.md.*
+See `T3_INTEGRATION_PLAN.md` for details.
